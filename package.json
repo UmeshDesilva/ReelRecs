@@ -1,0 +1,14 @@
+{
+  "name": "ReelRecs",
+  "description": "An AI-powered movie recommendation chatbot. Ask ReelRecs for movie suggestions and get personalized recommendations powered by OpenAI embeddings and GPT-4.",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
